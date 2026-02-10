@@ -1,0 +1,25 @@
+-- GUI Exploit Sederhana pakai Kavo UI
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptc/Kavo-UI-Library/main/source.lua"))()
+local Window = Library.CreateLib("Daffa Executor", "DarkTheme")
+
+local Tab1 = Window:NewTab("Main")
+local Section1 = Tab1:NewSection("Fitur OP")
+
+Section1:NewButton("Fly (F toggle)", "Terbang bebas", function()
+    -- paste kode fly di atas sini
+    print("Fly diaktifkan!")
+end)
+
+Section1:NewSlider("Fly Speed", "Atur kecepatan fly", 500, 10, function(value)
+    flySpeed = value  -- variabel dari script fly
+end)
+
+Section1:NewToggle("Infinite Jump", "Jump tanpa batas", function(state)
+    if state then
+        -- konek infinite jump
+    else
+        -- matiin
+    end
+end)
+
+print("GUI Daffa Executor LOADED! Buka dengan Right Ctrl atau tombol lain")
